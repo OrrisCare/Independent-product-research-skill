@@ -1,0 +1,15 @@
+{
+  "name": "orris-skills",
+  "owner": {
+    "name": "OrrisCare",
+    "url": "https://github.com/OrrisCare"
+  },
+  "plugins": [
+    {
+      "name": "independent-product-research",
+      "source": "./",
+      "description": "Answers any shopping or buying question (best X, X vs Y, which X should I buy, gift ideas) from independent evidence instead of AI-optimized lists, paid reviews and influencer hype.",
+      "category": "research"
+    }
+  ]
+}
